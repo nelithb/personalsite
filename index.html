@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Website</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: black;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Helvetica", Arial, sans-serif;
+        overflow: hidden;
+      }
+
+      .radial-container {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .lightning-arrow {
+        position: absolute;
+        width: 240px;
+        height: 192px;
+        background-image: url("lightning-arrow.jpg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+
+      .lightning-1 {
+        top: 5%;
+        left: 50%;
+        transform: translateX(-50%) rotate(0deg);
+      }
+
+      .lightning-2 {
+        top: 18%;
+        right: 15.4%;
+        transform: rotate(60deg);
+      }
+
+      .lightning-3 {
+        bottom: 30%;
+        right: 15.4%;
+        transform: rotate(120deg);
+      }
+
+      .lightning-4 {
+        bottom: 5%;
+        left: 50%;
+        transform: translateX(-50%) rotate(180deg);
+      }
+
+      .lightning-5 {
+        bottom: 30%;
+        left: 15.4%;
+        transform: rotate(240deg);
+      }
+
+      .lightning-6 {
+        top: 30%;
+        left: 15.4%;
+        transform: rotate(300deg);
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .name {
+        color: white;
+        font-family: "Helvetica", Arial, sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+        text-align: right;
+        width: 100%;
+      }
+
+      .nav-row {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-item {
+        color: white;
+        font-family: "Helvetica", Arial, sans-serif;
+        font-weight: 700;
+        font-size: 15px;
+        text-align: center;
+        cursor: pointer;
+        transition: opacity 0.3s ease;
+      }
+
+      .nav-item:hover {
+        opacity: 0.7;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="radial-container">
+      <div class="lightning-arrow lightning-1"></div>
+      <div class="lightning-arrow lightning-2"></div>
+      <div class="lightning-arrow lightning-3"></div>
+      <div class="lightning-arrow lightning-4"></div>
+      <div class="lightning-arrow lightning-5"></div>
+      <div class="lightning-arrow lightning-6"></div>
+
+      <div class="container">
+        <div class="name">nelith</div>
+        <div class="nav-row">
+          <div class="nav-item">writing</div>
+          <div class="nav-item">projects</div>
+          <div class="nav-item">music</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
